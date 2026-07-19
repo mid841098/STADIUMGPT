@@ -1,5 +1,5 @@
 export async function sendMessage(messages) {
-  const response = await fetch("http://localhost:5000/chat", {
+  const response = await fetch("https://stadiumgpt-1.onrender.com/chat", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -9,7 +9,10 @@ export async function sendMessage(messages) {
     }),
   });
 
-  const data = await response.json();
+  if (!response.ok) {
+    throw new Error("Failed to connect to the server.");
+  }
 
+  const data = await response.json();
   return data;
 }
