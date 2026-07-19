@@ -1,16 +1,166 @@
-# React + Vite
+# 🏟 StadiumGPT
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered Smart Stadium Assistant built using **React**, **Node.js**, **Express**, and **Google Gemini AI** to enhance the stadium experience for football fans.
 
-Currently, two official plugins are available:
+## 🌟 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🤖 AI Stadium Assistant
+- 🗺 Stadium Navigation
+- 👥 Crowd Monitoring
+- 🍔 Food Court Finder
+- 🚑 Emergency Assistance
+- 📅 Match Schedule
+- 💬 Interactive AI Chat
+- ⚡ Responsive User Interface
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+### Frontend
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend
+- Node.js
+- Express.js
+- Google Gemini API
+
+---
+
+## 📂 Project Structure
+
+```
+StadiumGPT
+│
+├── src
+│   ├── components
+│   ├── layouts
+│   ├── pages
+│   ├── services
+│   ├── styles
+│   └── App.jsx
+│
+├── server
+│   ├── index.js
+│   ├── package.json
+│   └── .env
+│
+├── package.json
+└── README.md
+```
+
+---
+
+## 🚀 Installation
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/StadiumGPT.git
+```
+
+```bash
+cd StadiumGPT
+```
+
+### Install Frontend
+
+```bash
+npm install
+```
+
+### Install Backend
+
+```bash
+cd server
+npm install
+```
+
+---
+
+## 🔑 Environment Variables
+
+Create a `.env` file inside the **server** folder.
+
+```env
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+```
+
+---
+
+## ▶️ Run Frontend
+
+From the project root:
+
+```bash
+npm run dev
+```
+
+Frontend runs at:
+
+```
+http://localhost:5173
+```
+
+---
+
+## ▶️ Run Backend
+
+```bash
+cd server
+npm start
+```
+
+Backend runs at:
+
+```
+http://localhost:5000
+```
+
+---
+
+## 📸 Screenshots
+
+Add screenshots here after deployment.
+
+Example:
+
+- Home Page
+- AI Chat
+- Navigation
+- Crowd Monitor
+
+---
+
+## 🎯 Future Improvements
+
+- Live Stadium Maps
+- QR Code Ticket Integration
+- Real-time Crowd Analytics
+- Voice Assistant
+- Multi-language Support
+- Live Match Updates
+- Push Notifications
+
+---
+
+## 👨‍💻 Author
+
+**Midhun S**
+
+Computer Science and Engineering Student
+
+---
+
+## 📄 License
+
+This project is developed for educational and hackathon purposes.
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub.
